@@ -1,4 +1,6 @@
-show progress while loading
+continuing listing article from last index
+
+on sources & topics page, clicking Play should speak
 
 Create mobile apps
 
